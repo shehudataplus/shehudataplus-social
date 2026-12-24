@@ -1,0 +1,15 @@
+name = "dataplus-social"
+pages_build_output_dir = "public"
+compatibility_date = "2026-12-24"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dataplus-social-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "dataplus-social-media"
+
+[vars]
+APP_NAME = "Circle"
